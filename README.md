@@ -1,4 +1,5 @@
 
+**Proxy:** https://majorand.github.io/Dynamic/
 
 ![Frame_1_6](https://github.com/NebulaServices/Dynamic/assets/81369743/373dc333-ff38-46c7-90f7-bd34899a6807)
 ![Version](https://img.shields.io/badge/status-BETA-build) 
